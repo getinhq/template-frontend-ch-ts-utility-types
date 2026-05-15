@@ -1,0 +1,10 @@
+{
+  "name": "frontend-challenge",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "vitest run", "build": "tsc --noEmit" },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
